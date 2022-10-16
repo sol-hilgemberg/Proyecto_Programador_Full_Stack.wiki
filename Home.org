@@ -1,19 +1,21 @@
-Equipo de Trabajo:*  
+*Equipo de Trabajo:**  
 Po - Scrum Master: Sol Hilgemberg - Marcos Peralta * 
 
-Team Developer : Carla Zalazar - Rodrigo Galante - María luz Opazo - Paula Peralta - Lautaro Nieto
-Stackholders: Juan Cruz - Claudia Maldonado 
+*Team Developer* : Carla Zalazar - Rodrigo Galante - María luz Opazo - Paula Peralta - Lautaro Nieto
+*Stackholders:* Juan Cruz - Claudia Maldonado 
 
-Proyecto: Smartfit.com.  Sistemas de Registro de Gimnasio * 
+*Datos participantes*: LINK:https://docs.google.com/spreadsheets/d/1x1FDwn4kq5DnZJPWh5GgN6ubjKn4sr2VDSNfiKJezM8/edit#gid=634347005
 
-Sprint 0 : Planning* 
-Product Owner : comunica el objetivo. * 
+*Proyecto: Smartfit.com.*  Sistemas de Registro de Gimnasio * 
+
+*Sprint 0 :* Planning *   
+Product Owner: comunica el objetivo. * 
 Metodología de Desarrollo de Software Teniendo en cuanta lA metodología IEEE** 
 Planificación y análisis. * 
 Análisis y definición de los requerimientos.* 
 Definimos Ceremonias. (Planning -Daily -review - retrospectiv) 
 
-Sprint 1:
+*Sprint 1:*
 Review Dirigida por el Scrum Master  donde tratamos etapa Sprint Backlog.
 Se asegura que el proyectos sea transparente, visible y comprensible. * 
 Daily :  reuniones del equipo una vez al día. 
