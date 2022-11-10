@@ -21,9 +21,14 @@ Definimos Ceremonias. (Planning -Daily -review - retrospectiv)
 *Sprint 1:*
 Review Dirigida por el Scrum Master  donde tratamos etapa Sprint Backlog.
 Se asegura que el proyectos sea transparente, visible y comprensible. * 
-Daily :  reuniones del equipo una vez al día. 
+Daily : Realizamos reuniones del equipo una vez al día, tratamos puntos claves y de corta duracion.  
 Product Increment : Parte del proyecto definido. 
 
+*Sprint 3:*
+Review 
+* 
+Daily : Con el proyecto avanzado las reuniones en la plataforma meet fueron realizdas una vez a la semana. 
+Product Increment : Definimos la empresa proveedora de Hosting y Dominios. La eleccion fue una extencion .com, Plan WordPress Advance a 5 años.
 
 
 
