@@ -27,7 +27,7 @@ Product Increment : Parte del proyecto definido.
 *Sprint 3:*
 Review 
 * 
-Daily : Con el proyecto avanzado las reuniones en la plataforma meet fueron realizdas una vez a la semana. 
+Daily : Con el proyecto avanzado las reuniones en la plataforma meet fueron realizadas una vez a la semana. 
 Product Increment : Definimos la empresa proveedora de Hosting y Dominios. La eleccion fue una extencion .com, Plan WordPress Advance a 5 años.
 
 
