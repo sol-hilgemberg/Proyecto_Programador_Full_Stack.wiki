@@ -1,3 +1,4 @@
+
 *** Sistemas de Registro de Gimnasio *
 *Equipo de Trabajo:**
   
@@ -15,28 +16,22 @@
 Product Owner: comunica el objetivo. * 
 Metodología de Desarrollo de Software Teniendo en cuanta lA metodología IEEE** 
 Planificación y análisis. * 
-Análisis y definición de los requerimientos.* 
+Análisis y definición de los requerimientos. * 
 Definimos Ceremonias. (Planning -Daily -review - retrospectiv) 
 
 *Sprint 1:*
-Review Dirigida por el Scrum Master  donde tratamos etapa Sprint Backlog.
-Se asegura que el proyectos sea transparente, visible y comprensible. * 
+Review Dirigida por el Scrum Master donde tratamos etapa Sprint Backlog.
+Se asegura que el proyecto sea transparente, visible y comprensible. * 
 Daily : Realizamos reuniones del equipo una vez al día, tratamos puntos claves y de corta duracion.  
 Product Increment : Parte del proyecto definido. 
 
 *Sprint 3:*
-Review 
-* 
+Review * 
 Daily : Con el proyecto avanzado las reuniones en la plataforma meet fueron realizadas una vez a la semana. 
-Product Increment : Definimos la empresa proveedora de Hosting y Dominios. La eleccion fue una extencion .com, Plan WordPress Advance a 5 años.
+Product Increment : Definimos la empresa proveedora de Hosting y Dominios. La elección fue una extensión .com, Plan WordPress Advanced a 5 años.
+Edición de video y Entrega del Proyecto - Reunión Final.
 
-
-
-
-
-
-
-
+VIDEO DEL EQUIPO 105 - https://youtu.be/X3MjkMOjlgA - 
 
 
 
